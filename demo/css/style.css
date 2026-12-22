@@ -395,3 +395,10 @@ p { margin: 0 0 1em; }
   .feed-grid { grid-template-columns: 1fr; grid-template-areas: "head" "frame" "extras"; row-gap: 28px; }
 }
 @media (max-width: 680px) { .feed-extras .btn { width: 100%; margin: 0 0 12px; } .feed-extras .week-card { margin-top: 12px; } }
+.nav a, .header-actions .btn { white-space: nowrap; }
+@media (max-width: 1260px) and (min-width: 1021px) {
+  .header-row { gap: 16px; }
+  .nav { gap: 16px; }
+  .nav a { font-size: .92rem; letter-spacing: 1px; }
+  .brand-sub { display: none; }
+}
