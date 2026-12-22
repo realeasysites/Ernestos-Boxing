@@ -222,7 +222,7 @@ p { margin: 0 0 1em; }
 .vets p { font-size: 1.1rem; opacity: .9; max-width: 52ch; }
 
 /* Feed */
-.feed { padding: 100px 0; }
+.feed { padding: 90px 0; background: var(--paper-2); border-bottom: 3px double var(--ink); }
 .feed-grid { display: grid; grid-template-columns: 1fr 500px; gap: 56px; align-items: start; }
 .feed-copy h2 { margin-bottom: 16px; }
 .feed-copy .btn { margin: 8px 0 32px; }
@@ -376,3 +376,22 @@ p { margin: 0 0 1em; }
 .sign-photo { margin: 26px 0 0; border: 3px solid var(--ink); background: #fffaf0; padding: 10px 10px 0; box-shadow: 6px 6px 0 var(--ink); rotate: -1.5deg; }
 .sign-photo img { width: 100%; border: 2px solid var(--ink); }
 .sign-photo figcaption { font-family: var(--cond); text-transform: uppercase; letter-spacing: 2px; font-weight: 700; text-align: center; padding: 8px 0; font-size: .9rem; }
+
+.week-card { background: var(--ink); color: var(--paper); border: 3px solid var(--ink); box-shadow: 6px 6px 0 var(--red); padding: 22px 24px; max-width: 460px; }
+.week-card h3 { font-family: var(--display); font-weight: 400; color: var(--gold); font-size: 1.4rem; margin-bottom: 10px; }
+.week-card ul { list-style: none; margin: 0 0 12px; padding: 0; }
+.week-card li { display: flex; gap: 14px; padding: 8px 0; border-bottom: 1px dashed rgba(243,233,210,.2); font-size: .98rem; }
+.week-card li span { font-family: var(--cond); font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: var(--sky); min-width: 38px; }
+.week-card p { margin: 0; font-size: .92rem; color: rgba(243,233,210,.8); }
+.week-card a { color: var(--gold); font-weight: 600; }
+
+.feed-grid { grid-template-columns: 1fr 500px; grid-template-areas: "head frame" "extras frame"; grid-template-rows: auto 1fr; row-gap: 0; }
+.feed-head { grid-area: head; }
+.feed-extras { grid-area: extras; }
+.fb-frame { grid-area: frame; }
+.feed-extras .btn { margin: 8px 0 28px; }
+.feed-extras .btn-ghost { margin-left: 8px; }
+@media (max-width: 1020px) {
+  .feed-grid { grid-template-columns: 1fr; grid-template-areas: "head" "frame" "extras"; row-gap: 28px; }
+}
+@media (max-width: 680px) { .feed-extras .btn { width: 100%; margin: 0 0 12px; } .feed-extras .week-card { margin-top: 12px; } }
