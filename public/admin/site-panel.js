@@ -16,6 +16,7 @@
     setTimeout(function () { if (el.textContent === text) el.textContent = ''; }, 4000);
   }
   function fill(site) {
+    if (!site) return;
     days = site.days || ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
     var a = site.announcement || {};
     document.getElementById('noticeText').value = a.text || '';

@@ -26,7 +26,7 @@ router.get('/api/site', (req, res) => {
   const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
   const live = a.text && (!a.until || a.until >= today);
   res.setHeader('Cache-Control', 'no-store');
-  res.json({ announcement: live ? a.text : '', schedule: site.schedule, days: db.DAYS, scheduleNote: site.scheduleNote });
+  res.json({ announcement: live ? a.text : '', announcementUntil: live ? (a.until || '') : '', schedule: site.schedule, days: db.DAYS, scheduleNote: site.scheduleNote });
 });
 
 router.post('/api/signup', async (req, res) => {

@@ -37,7 +37,8 @@
   fetch('/api/site').then(function (r) { return r.ok ? r.json() : null; }).then(function (site) {
     if (!site) return;
     var bar = document.getElementById('gymNotice');
-    if (bar && site.announcement) {
+    var todayET = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+    if (bar && site.announcement && !(site.announcementUntil && site.announcementUntil < todayET)) {
       document.getElementById('gymNoticeText').textContent = site.announcement;
       bar.hidden = false;
     }
