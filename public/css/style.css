@@ -408,3 +408,7 @@ p { margin: 0 0 1em; }
 .notice[hidden] { display: none; }
 .notice-tag { font-family: var(--cond); text-transform: uppercase; letter-spacing: 2px; font-weight: 800; font-size: .85rem; background: var(--ink); color: var(--gold); padding: 3px 10px; border-radius: 99px; }
 .notice a { font-family: var(--cond); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 800; color: var(--red-dk); }
+
+.womens-cta { display: flex; gap: 16px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+.womens-cta span { font-family: var(--cond); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700; }
+@media (max-width: 680px) { .womens-cta .btn { width: 100%; } }
