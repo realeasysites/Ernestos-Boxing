@@ -412,3 +412,21 @@ p { margin: 0 0 1em; }
 .womens-cta { display: flex; gap: 16px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
 .womens-cta span { font-family: var(--cond); text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700; }
 @media (max-width: 680px) { .womens-cta .btn { width: 100%; } }
+
+/* Origin story */
+.origin { padding: 100px 0; background: var(--ink); color: var(--paper); position: relative; }
+.origin::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(-45deg, transparent 0 22px, rgba(255,255,255,.02) 22px 44px); pointer-events: none; }
+.origin-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; align-items: center; position: relative; }
+.clipping { background: #efe3c6; color: var(--ink); border: 3px solid var(--paper); padding: 26px 24px; rotate: -2deg; box-shadow: 10px 10px 0 var(--red); }
+.clip-stamp { font-family: var(--cond); text-transform: uppercase; letter-spacing: 3px; font-weight: 800; color: var(--red); border: 2px solid var(--red); display: inline-block; padding: 4px 10px; rotate: -3deg; margin-bottom: 16px; }
+.clip-years { list-style: none; margin: 0; padding: 0; }
+.clip-years li { display: grid; grid-template-columns: 74px 1fr; gap: 14px; padding: 14px 0; border-top: 1.5px dashed rgba(22,20,18,.35); }
+.clip-years b { font-family: var(--display); font-weight: 400; font-size: 1.7rem; color: var(--red); -webkit-text-stroke: .5px var(--ink); line-height: 1; }
+.clip-years span { font-size: .98rem; line-height: 1.45; }
+.origin .eyebrow { color: var(--gold); }
+.origin-copy h2 { color: var(--paper); margin-bottom: 20px; }
+.origin-copy p { color: rgba(243,233,210,.85); font-size: 1.08rem; max-width: 60ch; }
+.origin-now { color: var(--paper) !important; font-weight: 600; border-left: 4px solid var(--gold); padding-left: 16px; }
+.origin-src a { color: var(--sky); font-family: var(--cond); text-transform: uppercase; letter-spacing: 1.2px; font-weight: 700; font-size: .95rem; }
+@media (max-width: 1020px) { .origin-grid { grid-template-columns: 1fr; gap: 44px; } .clipping { max-width: 520px; } }
+@media (max-width: 680px) { .origin { padding: 70px 0; } .clipping { rotate: 0deg; } }
