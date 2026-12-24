@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="/demo-mode.js"></script>
+  <script src="/demo-mode.js"></script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ernesto's Boxing Gym | Boxing Classes in Portland, ME | First Class Free</title>
@@ -46,6 +46,12 @@
 <body>
 
 <a class="skip" href="#main">Skip to content</a>
+
+<div class="notice" id="gymNotice" role="status" hidden>
+  <span class="notice-tag">Gym update</span>
+  <span id="gymNoticeText"></span>
+  <a href="#feed">Hours &amp; posts</a>
+</div>
 
 <div class="promo" id="vetPromo" hidden>
   <span class="promo-star">★</span>
@@ -140,13 +146,13 @@
         <a class="btn btn-ghost" href="https://www.instagram.com/ernestos_boxing_gym/" target="_blank" rel="noopener">@ernestos_boxing_gym</a>
         <div class="week-card">
           <h3>This week's classes</h3>
-          <ul>
+          <ul id="weekList">
             <li><span>Tue</span>Women's 9:00 AM · Functional 10:30 AM · Adult 6:30 PM</li>
             <li><span>Thu</span>Adult Boxing 6:30 PM</li>
             <li><span>Fri</span>Conditioning 5:30 PM</li>
             <li><span>Sat</span>Women's Boxing 9:00 AM</li>
           </ul>
-          <p>Open gym &amp; youth times: see the latest post or call <a href="tel:+12077471948">(207) 747-1948</a>.</p>
+          <p id="weekNote">Open gym &amp; youth times: see the latest post or call <a href="tel:+12077471948">(207) 747-1948</a>.</p>
         </div>
       </div>
       <div class="fb-frame">

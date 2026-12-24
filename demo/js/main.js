@@ -31,6 +31,26 @@
     });
   });
 
+  // Owner-managed gym update + weekly schedule
+  function esc(v) { return String(v).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function linkPhone(text) { return esc(text).replace(/\(?(\d{3})\)?[ .-]?(\d{3})[ .-]?(\d{4})/g, '<a href="tel:+1$1$2$3">($1) $2-$3</a>'); }
+  fetch('/api/site').then(function (r) { return r.ok ? r.json() : null; }).then(function (site) {
+    if (!site) return;
+    var bar = document.getElementById('gymNotice');
+    var todayET = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+    if (bar && site.announcement && !(site.announcementUntil && site.announcementUntil < todayET)) {
+      document.getElementById('gymNoticeText').textContent = site.announcement;
+      bar.hidden = false;
+    }
+    var list = document.getElementById('weekList');
+    if (list && site.schedule) {
+      var rows = (site.days || Object.keys(site.schedule)).filter(function (d) { return site.schedule[d]; });
+      if (rows.length) list.innerHTML = rows.map(function (d) { return '<li><span>' + esc(d) + '</span>' + esc(site.schedule[d]) + '</li>'; }).join('');
+    }
+    var note = document.getElementById('weekNote');
+    if (note && site.scheduleNote) note.innerHTML = linkPhone(site.scheduleNote);
+  }).catch(function () {});
+
   // Year
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
