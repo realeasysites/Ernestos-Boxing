@@ -51,3 +51,21 @@ button, input, select { font: inherit; }
 .del:hover { background: #c8262e; color: #fff; }
 
 @media (max-width: 600px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+.site-panel { background: #161412; color: #f3e9d2; border: 2px solid #161412; border-top: 6px solid #e8a630; padding: 16px 18px; margin-bottom: 18px; }
+.site-panel h2 { margin: 0 0 10px; font-size: 1.15rem; }
+.site-panel h2 small { font-weight: 500; font-size: .8rem; color: #bdb2a3; margin-left: 6px; }
+.sp-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.sp-row #noticeText { flex: 1 1 280px; padding: 10px 12px; border-radius: 6px; border: 2px solid #f3e9d2; }
+.sp-until { font-size: .85rem; display: flex; gap: 6px; align-items: center; }
+.sp-until input { padding: 7px; border-radius: 6px; border: 0; }
+.site-panel button { background: #e8a630; color: #161412; border: 0; border-radius: 6px; padding: 9px 16px; font-weight: 800; cursor: pointer; }
+.site-panel button.ghost { background: transparent; color: #f3e9d2; border: 1.5px solid #f3e9d2; }
+.sp-status { color: #8ec9de; font-size: .88rem; margin: 8px 0 0; min-height: 1.1em; }
+.sp-sched { margin-top: 10px; border-top: 1px solid rgba(243,233,210,.2); padding-top: 10px; }
+.sp-sched summary { cursor: pointer; font-weight: 700; color: #e8a630; }
+.sched-rows { display: grid; gap: 6px; margin: 10px 0; }
+.sched-rows label { display: grid; grid-template-columns: 46px 1fr; align-items: center; gap: 8px; }
+.sched-rows span { font-weight: 800; color: #8ec9de; }
+.sched-rows input, .sched-note input { padding: 8px 10px; border-radius: 6px; border: 0; width: 100%; }
+.sched-note { display: grid; gap: 4px; font-size: .85rem; margin-bottom: 10px; }

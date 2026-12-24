@@ -19,6 +19,16 @@ function rateLimited(ip) {
 
 const clean = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
+// Gym announcement + weekly schedule (edited by the owner in /admin).
+router.get('/api/site', (req, res) => {
+  const site = db.getSite();
+  const a = site.announcement || {};
+  const today = new Date().toLocaleDateString('en-CA', { timeZone: 'America/New_York' });
+  const live = a.text && (!a.until || a.until >= today);
+  res.setHeader('Cache-Control', 'no-store');
+  res.json({ announcement: live ? a.text : '', schedule: site.schedule, days: db.DAYS, scheduleNote: site.scheduleNote });
+});
+
 router.post('/api/signup', async (req, res) => {
   const b = req.body || {};
   if (b.website) return res.json({ ok: true }); // honeypot

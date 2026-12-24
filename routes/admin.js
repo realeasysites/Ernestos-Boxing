@@ -37,6 +37,14 @@ router.post('/api/admin/logout', (req, res) => {
   res.json({ ok: true });
 });
 
+router.get('/api/admin/site', auth.requireAuth, (req, res) => {
+  res.json({ ...db.getSite(), days: db.DAYS });
+});
+
+router.put('/api/admin/site', auth.requireAuth, (req, res) => {
+  res.json({ ok: true, site: db.saveSite(req.body || {}) });
+});
+
 router.get('/api/admin/signups', auth.requireAuth, (req, res) => {
   res.json({ signups: db.listSignups(), statuses: db.STATUSES });
 });

@@ -17,10 +17,30 @@
     </div>
   </header>
   <main class="dash">
+    <section class="site-panel" aria-labelledby="sp-title">
+      <h2 id="sp-title">Gym update <small>shows at the top of your website</small></h2>
+      <form id="noticeForm" class="sp-row">
+        <input id="noticeText" maxlength="240" placeholder="e.g. Closed today for the storm · Open Christmas Eve 9am–Noon">
+        <label class="sp-until">Show until <input type="date" id="noticeUntil"></label>
+        <button type="submit">Post</button>
+        <button type="button" id="noticeClear" class="ghost">Take down</button>
+      </form>
+      <p class="sp-status" id="noticeStatus"></p>
+      <details class="sp-sched">
+        <summary>Edit weekly class schedule</summary>
+        <form id="schedForm">
+          <div id="schedRows" class="sched-rows"></div>
+          <label class="sched-note">Note under the schedule<input id="schedNote" maxlength="240"></label>
+          <button type="submit">Save schedule</button>
+          <span class="sp-status" id="schedStatus"></span>
+        </form>
+      </details>
+    </section>
     <section class="stats" id="stats"></section>
     <div class="filters" id="filters"></div>
     <div id="list" class="list"><p class="empty">Loading…</p></div>
   </main>
   <script src="/admin/admin.js"></script>
+  <script src="/admin/site-panel.js"></script>
 </body>
 </html>

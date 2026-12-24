@@ -46,6 +46,12 @@
 
 <a class="skip" href="#main">Skip to content</a>
 
+<div class="notice" id="gymNotice" role="status" hidden>
+  <span class="notice-tag">Gym update</span>
+  <span id="gymNoticeText"></span>
+  <a href="#feed">Hours &amp; posts</a>
+</div>
+
 <div class="promo" id="vetPromo" hidden>
   <span class="promo-star">★</span>
   <span><strong>Veterans &amp; active duty military:</strong> train free for two weeks in November.</span>
@@ -59,6 +65,7 @@
       <span class="brand-text"><span class="brand-name">Ernesto's</span><span class="brand-sub">Boxing Gym · Portland</span></span>
     </a>
     <nav class="nav" id="nav" aria-label="Main">
+      <a href="#feed">Hours</a>
       <a href="#card">Classes</a>
       <a href="#rates">Membership</a>
       <a href="#gym">The Gym</a>
@@ -118,8 +125,39 @@
       <li><b>Kids 8+</b> &amp; adults of all ages</li>
       <li><b>Mon–Sat</b> classes + open gym</li>
       <li><b>$20</b> day pass</li>
-      <li><b>5.0 ★</b> on ClassPass</li>
+      <li><b>5.0 ★</b> 27 reviews on ClassPass</li>
     </ul>
+  </section>
+
+  <!-- SOCIAL FEED -->
+  <section class="feed" id="feed" aria-label="Hours and latest posts">
+    <div class="wrap feed-grid">
+      <div class="feed-copy feed-head">
+        <p class="eyebrow">Live from the gym</p>
+        <h2>Hours &amp; updates.</h2>
+        <p class="sec-lede">Ernesto's posts hours, schedule changes, closures and events on Facebook first. The latest posts are right here. Check before you head over.</p>
+      </div>
+      <div class="feed-extras">
+        <a class="btn btn-ink" href="https://www.facebook.com/p/Ernestos-Boxing-Gym-61591196230643/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.8v8h3.3z"/></svg>
+          Follow on Facebook
+        </a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/ernestos_boxing_gym/" target="_blank" rel="noopener">@ernestos_boxing_gym</a>
+        <div class="week-card">
+          <h3>This week's classes</h3>
+          <ul id="weekList">
+            <li><span>Tue</span>Women's 9:00 AM · Functional 10:30 AM · Adult 6:30 PM</li>
+            <li><span>Thu</span>Adult Boxing 6:30 PM</li>
+            <li><span>Fri</span>Conditioning 5:30 PM</li>
+            <li><span>Sat</span>Women's Boxing 9:00 AM</li>
+          </ul>
+          <p id="weekNote">Open gym &amp; youth times: see the latest post or call <a href="tel:+12077471948">(207) 747-1948</a>.</p>
+        </div>
+      </div>
+      <div class="fb-frame">
+        <iframe title="Ernesto's Boxing Gym Facebook posts" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61591196230643&amp;tabs=timeline&amp;width=500&amp;height=680&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=false" width="500" height="680" allow="encrypted-media" style="border:none;overflow:hidden"></iframe>
+      </div>
+    </div>
   </section>
 
   <!-- PROGRAMS as a fight card -->
@@ -267,7 +305,7 @@
     <div class="wrap">
       <header class="sec-head center">
         <p class="eyebrow">From the corner</p>
-        <h2>5.0 stars. Every review.</h2>
+        <h2>27 reviews. 5.0 stars.</h2>
         <p class="sec-lede">What members are saying on ClassPass.</p>
       </header>
       <div class="quotes">
@@ -288,29 +326,6 @@
         <h2>Veterans &amp; active duty train free for two weeks this November.</h2>
         <p>Come to as many classes and open gyms as you like during those two weeks. Reach out and we'll get you started.</p>
         <a class="btn btn-gold" href="#join" data-program="Veterans &amp; active duty">Start My Two Weeks</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- SOCIAL FEED -->
-  <section class="feed" id="feed">
-    <div class="wrap feed-grid">
-      <div class="feed-copy">
-        <p class="eyebrow">Fresh from the gym</p>
-        <h2>Follow the fight.</h2>
-        <p class="sec-lede">Open houses, kids' classes, events and pop-ups go up on Facebook and Instagram first. Follow along so you don't miss the next one.</p>
-        <a class="btn btn-ink" href="https://www.facebook.com/p/Ernestos-Boxing-Gym-61591196230643/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.4V14h2.8v8h3.3z"/></svg>
-          Follow on Facebook
-        </a>
-        <a class="btn btn-ghost" href="https://www.instagram.com/ernestos_boxing_gym/" target="_blank" rel="noopener">@ernestos_boxing_gym</a>
-        <figure class="flyer">
-          <img src="/img/open-house.jpg" alt="Flyer for Ernesto's Halloween Day open house, October 31, 2026" width="472" height="590" loading="lazy">
-          <figcaption>Grand opening · Oct 31, 2026</figcaption>
-        </figure>
-      </div>
-      <div class="fb-frame">
-        <iframe title="Ernesto's Boxing Gym Facebook posts" src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61591196230643&amp;tabs=timeline&amp;width=500&amp;height=680&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=false&amp;show_facepile=false" width="500" height="680" loading="lazy" allow="encrypted-media" style="border:none;overflow:hidden"></iframe>
       </div>
     </div>
   </section>
